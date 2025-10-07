@@ -1,0 +1,92 @@
+# Data files - exclude all raw and processed data
+01_data/1_raw/**/*.xlsx
+01_data/1_raw/**/*.csv
+01_data/1_raw/**/*.xls
+01_data/1_raw/**/*.json
+01_data/1_raw/**/*.parquet
+01_data/1_raw/**/*.feather
+01_data/2_processed/**/*.xlsx
+01_data/2_processed/**/*.csv
+01_data/2_processed/**/*.xls
+01_data/2_processed/**/*.json
+01_data/2_processed/**/*.parquet
+01_data/2_processed/**/*.feather
+
+# Generated outputs
+04_outputs/1_figures/**/*
+04_outputs/2_tables/**/*
+
+# Literature files (PDFs, large documents)
+05_literature/**/*.pdf
+05_literature/**/*.docx
+05_literature/**/*.doc
+05_literature/**/*.pptx
+05_literature/**/*.ppt
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+
+# Jupyter Notebook
+.ipynb_checkpoints
+*/.ipynb_checkpoints/*
+
+# Environment
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Temporary files
+*.tmp
+*.temp
+*.log
+*.bak
+*.backup
+
+# Large files (over 100MB)
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Keep empty directories with .gitkeep files
+!.gitkeep
